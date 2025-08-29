@@ -1,0 +1,15 @@
+{
+  "name": "bajaj",
+  "version": "1.0.0",
+  "description": "BFHL API for coding challenge",
+  "main": "bajaj.js",
+  "scripts": {
+    "start": "node bajaj.js"
+  },
+  "keywords": [],
+  "author": "Yash Pandey",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
